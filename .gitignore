@@ -1,0 +1,17 @@
+# Mac files
+.DS_Store
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE/project files
+.vscode/
+.idea/
+
+# Large cache files
+*.log
+outputs/
+tmp/
